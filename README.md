@@ -1,9 +1,6 @@
 # image_hiding_rdsformer
 Official PyTorch implementation of "High-capacity Image Hiding using Reversible Decomposition and a Self-attention Network" (RDSFormer).
 
-
-# RDSFormer
-
 ## Training
 
 Both training scripts use only DIV2K. Place the training images in `data/DIV2K/DIV2K_train_HR/` and the validation images in `data/DIV2K/DIV2K_valid_HR/`.
