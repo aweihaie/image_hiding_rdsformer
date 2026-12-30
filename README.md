@@ -23,7 +23,7 @@ With the default multi-image settings, each training and validation batch contai
 
 ## Pretrained weights
 
-**Google Drive** — Download link as https://drive.google.com/drive/folders/1AhP_dp1O5GA3KBmDCDtcxt_N8-jWATDt?usp=drive_link.
+**Google Drive** — Download link as https://drive.google.com/drive/folders/1AhP_dp1O5GA3KBmDCDtcxt_N8-jWATDt?usp=sharing.
 
 Download the weights for the task you want to test. Create a `checkpoints/` directory in the project root, next to `config.py`, and place the downloaded files in the matching subdirectories.
 
